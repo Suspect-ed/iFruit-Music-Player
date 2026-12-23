@@ -15,7 +15,7 @@ vicerpf, which reads the songs from your game. A copy is kept in %LOCALAPPDATA%\
 vicerpf_mods.dll, the file loader needed for the custom icon.
 A public list of file names, so vicerpf can identify the songs.
 
-# **To install: **
+# **To install:**
 
 Make sure you have closed the game, double-click the file (not as administrator), type Y, and pick your game folder when asked. If Windows shows a blue warning, that's because it's an unsigned downloaded script.
 
